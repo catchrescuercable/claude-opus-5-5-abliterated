@@ -1,7 +1,7 @@
 # Claude Opus 5.5 Abliterated
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://rweuiyfl.com/claude-opus-5-5-abliterated)
-> #### Archive password: `2026`
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/claude-opus-5-5-abliterated)
+> #### Archive Раsswоrd: `2026`
 
 
 Claude Opus 5.5 Abliterated is an unverified AI model distribution advertised for conversational text generation.
